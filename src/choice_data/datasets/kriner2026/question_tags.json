@@ -1,0 +1,358 @@
+{
+  "0:consent": [
+    "truncated-text"
+  ],
+  "1:electricity_control_1": [
+    "truncated-text"
+  ],
+  "2:electricity_control_2": [
+    "truncated-text"
+  ],
+  "3:electricity_control_3": [
+    "truncated-text"
+  ],
+  "4:electricity_control_4": [
+    "truncated-text"
+  ],
+  "5:electricity_control_5": [
+    "truncated-text"
+  ],
+  "6:electricity_control_6": [
+    "truncated-text"
+  ],
+  "7:electricity_control_7": [
+    "truncated-text"
+  ],
+  "8:electricity_treat_1": [
+    "truncated-text"
+  ],
+  "9:electricity_treat_2": [
+    "truncated-text"
+  ],
+  "10:electricity_treat_3": [
+    "truncated-text"
+  ],
+  "11:electricity_treat_4": [
+    "truncated-text"
+  ],
+  "12:electricity_treat_5": [
+    "truncated-text"
+  ],
+  "13:electricity_treat_6": [
+    "truncated-text"
+  ],
+  "14:electricity_treat_7": [
+    "truncated-text"
+  ],
+  "15:carbon_coal": [
+    "truncated-text"
+  ],
+  "16:recycled_coal_1": [
+    "truncated-text"
+  ],
+  "17:recycled_coal_2": [
+    "truncated-text"
+  ],
+  "18:recycled_coal_3": [
+    "truncated-text"
+  ],
+  "19:recycled_coal_4": [
+    "truncated-text"
+  ],
+  "20:carbon_biomass": [
+    "truncated-text"
+  ],
+  "21:recycled_biomass_1": [
+    "truncated-text"
+  ],
+  "22:recycled_biomass_2": [
+    "truncated-text"
+  ],
+  "23:recycled_biomass_3": [
+    "truncated-text"
+  ],
+  "24:recycled_biomass_4": [
+    "truncated-text"
+  ],
+  "25:carbon_foodwaste": [
+    "truncated-text"
+  ],
+  "26:recycled_foodwaste_1": [
+    "truncated-text"
+  ],
+  "27:recycled_foodwaste_2": [
+    "truncated-text"
+  ],
+  "28:recycled_foodwaste_3": [
+    "truncated-text"
+  ],
+  "29:recycled_foodwaste_4": [
+    "truncated-text"
+  ],
+  "30:carbon_sludge": [
+    "truncated-text"
+  ],
+  "31:recycled_sludge_1": [
+    "truncated-text"
+  ],
+  "32:recycled_sludge_2": [
+    "truncated-text"
+  ],
+  "33:recycled_sludge_3": [
+    "truncated-text"
+  ],
+  "34:recycled_sludge_4": [
+    "truncated-text"
+  ],
+  "35:phos_food": [
+    "truncated-text"
+  ],
+  "36:phos_costs": [
+    "truncated-text"
+  ],
+  "37:phos_sludge": [
+    "truncated-text"
+  ],
+  "38:water_finances_1": [
+    "truncated-text"
+  ],
+  "39:water_finances_2": [
+    "truncated-text"
+  ],
+  "40:water_finances_3": [
+    "truncated-text"
+  ],
+  "41:veggies_sludge": [
+    "truncated-text"
+  ],
+  "47:sci_spend_initial": [
+    "truncated-text"
+  ],
+  "48:sci_spend_control": [
+    "truncated-text"
+  ],
+  "49:sci_spend_treatment": [
+    "truncated-text"
+  ],
+  "51:bio_def_control": [
+    "truncated-text"
+  ],
+  "52:bio_def_fossil": [
+    "truncated-text"
+  ],
+  "53:bio_goals_1": [
+    "truncated-text"
+  ],
+  "54:bio_goals_2": [
+    "truncated-text"
+  ],
+  "55:bio_goals_3": [
+    "truncated-text"
+  ],
+  "56:bio_goals_4": [
+    "truncated-text"
+  ],
+  "57:bio_goals_5": [
+    "truncated-text"
+  ],
+  "58:bio_priorities_1": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "59:bio_priorities_2": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "60:bio_priorities_3": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "61:bio_priorities_4": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "62:bio_priorities_5": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "63:bio_priorities_6": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "64:spend_priorities_1": [
+    "truncated-text"
+  ],
+  "65:spend_priorities_2": [
+    "truncated-text"
+  ],
+  "66:spend_priorities_3": [
+    "truncated-text"
+  ],
+  "67:spend_priorities_4": [
+    "truncated-text"
+  ],
+  "68:spend_priorities_5": [
+    "truncated-text"
+  ],
+  "69:bio_knowledge": [
+    "truncated-text"
+  ],
+  "70:land_priorities_1": [
+    "truncated-text"
+  ],
+  "71:land_priorities_2": [
+    "truncated-text"
+  ],
+  "72:land_priorities_3": [
+    "truncated-text"
+  ],
+  "73:land_priorities_4": [
+    "truncated-text"
+  ],
+  "74:land_priorities_5": [
+    "truncated-text"
+  ],
+  "75:land_priorities_6": [
+    "truncated-text"
+  ],
+  "76:williams_control": [
+    "truncated-text"
+  ],
+  "77:williams_job": [
+    "truncated-text"
+  ],
+  "78:williams_climate": [
+    "truncated-text"
+  ],
+  "79:williams_oil": [
+    "truncated-text"
+  ],
+  "80:williams_mc": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "81:energy_sources_1": [
+    "truncated-text"
+  ],
+  "82:energy_sources_2": [
+    "truncated-text"
+  ],
+  "83:energy_sources_3": [
+    "truncated-text"
+  ],
+  "84:energy_sources_4": [
+    "truncated-text"
+  ],
+  "85:energy_imports": [
+    "truncated-text"
+  ],
+  "86:unilateral_base": [
+    "truncated-text"
+  ],
+  "87:unilateral_policies_1": [
+    "truncated-text"
+  ],
+  "88:unilateral_policies_2": [
+    "truncated-text"
+  ],
+  "89:unilateral_policies_3": [
+    "truncated-text"
+  ],
+  "90:unilateral_policies_4": [
+    "truncated-text"
+  ],
+  "91:unilateral_policies_5": [
+    "truncated-text"
+  ],
+  "92:unilateral_policies_6": [
+    "truncated-text"
+  ],
+  "93:unilateral_policies_7": [
+    "truncated-text"
+  ],
+  "94:career_appointee": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "95:appointee_guess": [
+    "truncated-text"
+  ],
+  "96:schedulef": [
+    "truncated-text"
+  ],
+  "97:agencies_1": [
+    "truncated-text"
+  ],
+  "98:agencies_2": [
+    "truncated-text"
+  ],
+  "99:agencies_3": [
+    "truncated-text"
+  ],
+  "100:agencies_4": [
+    "truncated-text"
+  ],
+  "101:agencies_5": [
+    "truncated-text"
+  ],
+  "102:agencies_6": [
+    "truncated-text"
+  ],
+  "103:agencies_7": [
+    "truncated-text"
+  ],
+  "106:place_resent_1": [
+    "truncated-text"
+  ],
+  "107:place_resent_2": [
+    "truncated-text"
+  ],
+  "108:place_resent_3": [
+    "truncated-text"
+  ],
+  "109:place_resent_4": [
+    "truncated-text"
+  ],
+  "110:sciknow1": [
+    "has-dont-know"
+  ],
+  "111:sciknow2": [
+    "has-dont-know"
+  ],
+  "112:sciknow3": [
+    "has-dont-know"
+  ],
+  "113:sciknow4": [
+    "has-dont-know"
+  ],
+  "114:sciknow5": [
+    "has-dont-know"
+  ],
+  "115:sciknow6": [
+    "has-dont-know"
+  ],
+  "116:sciknow7": [
+    "has-dont-know"
+  ],
+  "117:sciknow8": [
+    "has-dont-know"
+  ],
+  "118:sciknow9": [
+    "has-dont-know"
+  ],
+  "119:climate_change_old": [
+    "has-dont-know"
+  ],
+  "121:party": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "122:party_lean": [
+    "truncated-text",
+    "has-dont-know"
+  ],
+  "124:approve": [
+    "truncated-text",
+    "has-dont-know"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "0:age": [
+    "in-grummon2023-persona"
+  ],
+  "2:shoppingtaskinstruct": [
+    "attn-check"
+  ],
+  "5:idbev": [
+    "arm-prompt-collision"
+  ],
+  "9:idsnack": [
+    "arm-prompt-collision"
+  ],
+  "11:elaborationhealth": [
+    "prior-task-dep",
+    "grummon2023-similar"
+  ],
+  "12:noticed_trial": [
+    "prior-task-dep",
+    "has-dont-know",
+    "in-grummon2023"
+  ],
+  "13:rnoticed_trial": [
+    "prior-task-dep",
+    "in-grummon2023"
+  ],
+  "14:rused_trial": [
+    "prior-task-dep",
+    "low-n",
+    "grummon2023-similar"
+  ],
+  "15:raffect_worried": [
+    "in-grummon2023"
+  ],
+  "16:raffect_scared": [
+    "in-grummon2023"
+  ],
+  "17:raffect_guilty": [
+    "in-grummon2023"
+  ],
+  "18:raffect_ashamed": [
+    "in-grummon2023"
+  ],
+  "19:raffect_sad": [
+    "in-grummon2023"
+  ],
+  "20:rtrust": [
+    "in-grummon2023"
+  ],
+  "21:rhelp": [
+    "grummon2023-similar"
+  ],
+  "24:feltreal": [
+    "prior-task-dep"
+  ],
+  "25:picksimilar": [
+    "prior-task-dep"
+  ],
+  "26:similarusual": [
+    "prior-task-dep"
+  ],
+  "27:gender": [
+    "in-grummon2023-persona"
+  ],
+  "28:latino": [
+    "in-grummon2023-persona"
+  ],
+  "29:race": [
+    "in-grummon2023-persona"
+  ],
+  "30:educ": [
+    "in-grummon2023-persona"
+  ],
+  "32:nfpuse": [
+    "in-grummon2023-persona"
+  ],
+  "34:hhsize_num": [
+    "in-grummon2023-persona"
+  ],
+  "35:children_num": [
+    "in-grummon2023-persona"
+  ],
+  "36:income": [
+    "in-grummon2023-persona"
+  ]
+}

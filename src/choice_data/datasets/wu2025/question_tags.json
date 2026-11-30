@@ -1,0 +1,98 @@
+{
+  "3:cuomopolicyapproval": [
+    "has-dont-know"
+  ],
+  "52:ccaUP": [
+    "missing-context"
+  ],
+  "53:ccaDOWN": [
+    "missing-context"
+  ],
+  "54:ccaNOCHANGE": [
+    "missing-context"
+  ],
+  "55:cca_state": [
+    "missing-context"
+  ],
+  "56:local_cca": [
+    "missing-context"
+  ],
+  "57:personal_cca": [
+    "missing-context"
+  ],
+  "58:ccabenefit": [
+    "missing-context"
+  ],
+  "59:generalharassment1_1": [
+    "truncated-text"
+  ],
+  "60:generalharassment1_2": [
+    "truncated-text"
+  ],
+  "61:generalharassment1_3": [
+    "truncated-text"
+  ],
+  "62:generalharassment1_4": [
+    "truncated-text"
+  ],
+  "63:generalharassment1_5": [
+    "truncated-text"
+  ],
+  "64:generalharassment1_6": [
+    "truncated-text"
+  ],
+  "65:cuomoharassment11_1": [
+    "truncated-text"
+  ],
+  "66:cuomoharassment11_2": [
+    "truncated-text"
+  ],
+  "67:cuomoharassment11_3": [
+    "truncated-text"
+  ],
+  "68:cuomoharassment11_4": [
+    "truncated-text"
+  ],
+  "69:cuomoharassment11_5": [
+    "truncated-text"
+  ],
+  "70:cuomoharassment11_6": [
+    "truncated-text"
+  ],
+  "71:generalharassment21_1": [
+    "truncated-text"
+  ],
+  "72:generalharassment21_2": [
+    "truncated-text"
+  ],
+  "73:generalharassment21_3": [
+    "truncated-text"
+  ],
+  "74:generalharassment21_4": [
+    "truncated-text"
+  ],
+  "75:generalharassment21_5": [
+    "truncated-text"
+  ],
+  "76:generalharassment21_6": [
+    "truncated-text"
+  ],
+  "77:cuomoharassment21_1": [
+    "truncated-text"
+  ],
+  "78:cuomoharassment21_2": [
+    "truncated-text"
+  ],
+  "79:cuomoharassment21_3": [
+    "truncated-text"
+  ],
+  "80:cuomoharassment21_4": [
+    "truncated-text"
+  ],
+  "81:cuomoharassment21_5": [
+    "truncated-text"
+  ],
+  "82:cuomoharassment21_6": [
+    "truncated-text"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "6:work_status": [
+    "has-dont-know"
+  ],
+  "7:work_home": [
+    "has-dont-know"
+  ],
+  "10:covid_future": [
+    "has-dont-know"
+  ],
+  "11:covid_fed_approve": [
+    "unclean-text"
+  ],
+  "12:covid_china": [
+    "has-dont-know"
+  ],
+  "14:vaccine_safety": [
+    "has-dont-know"
+  ],
+  "15:mandatory_vax": [
+    "has-dont-know"
+  ],
+  "16:insurance": [
+    "has-dont-know"
+  ],
+  "23:pres_approval": [
+    "unclean-text",
+    "has-dont-know"
+  ]
+}
