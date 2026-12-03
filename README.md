@@ -79,6 +79,10 @@ The package covers the nine public discrete-choice datasets evaluated across Exp
 | `magistro2025` | AI & offshoring (Magistro et al. 2026) | Exp. 1 held-out test dataset | 5 | 5,525 | 21,005 | 55,298 | `dataverse_files.zip` |
 | `kreps2021` | Vaccines 2021 (Kreps et al. 2021) | Exp. 2 target dataset | 2 | 1,096 | 7,672 | 27,355 | `dataverse_files.zip` |
 
+## Open-weight models
+
+Open-weight decision models trained with this standardized choice format are published on Hugging Face in the [CHOICE Decision Models collection](https://huggingface.co/collections/davoodwadi/choice-decision-models-6b11ddb87d6ceedd5d080d80), linked with the accompanying [Hugging Face paper page](https://huggingface.co/papers/2611.31613). The release includes [`davoodwadi/choice-0.8b`](https://huggingface.co/davoodwadi/choice-0.8b), [`davoodwadi/choice-4b`](https://huggingface.co/davoodwadi/choice-4b), and [`davoodwadi/choice-9b`](https://huggingface.co/davoodwadi/choice-9b), initialized from KEV checkpoints and choice-trained across all eight non-validation studies while holding out Flights and EV adoption for validation checkpoint selection.
+
 ## Documentation and data governance
 
 Detailed specifications are documented in `docs/schema.md` (exact Arrow and Pandas column types, list invariants, PII guardrails, and adapter record format), `docs/harmonization.md` (declarative covariate vocabulary and strict fail-fast rules), and `docs/adding-a-dataset.md` (workflow for adding new public or proprietary choice studies).
